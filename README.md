@@ -1,5 +1,5 @@
 # mi-APIRest-nodejs-c26266
-________________________________________
+
 Obligatorio
 Premisa:
 Actualmente nuestro cliente tiene diversos productos en catálogo y precisa disponer de una API Rest desde donde su tienda oficial pueda administrarlos, habilitando la posibilidad de Leer, Crear, Actualizar y Eliminar la información sobre los productos.
