@@ -1,7 +1,7 @@
 # mi-APIRest-nodejs-c26266
 
-Obligatorio
-Premisa:
+Obligatorio Premisa:
+
 Actualmente nuestro cliente tiene diversos productos en catálogo y precisa disponer de una API Rest desde donde su tienda oficial pueda administrarlos, habilitando la posibilidad de Leer, Crear, Actualizar y Eliminar la información sobre los productos.
 La aplicación cuenta con una capa de autenticación para resguardad la seguridad de los datos que estarán alojados en una base de datos en la nube mediante el servicio Firestore de Firebase.
 Define una arquitectura escalable, separando las distintas responsabilidades de la aplicación en capas que permiten establecer rutas, controladores, servicios y modelos de forma clara y prolija, además de las carpetas necesarias para guardar middlewares y configuración a servicios externos.
