@@ -1,0 +1,20 @@
+# Dependencias de Node.js
+node_modules/
+
+# Variables de entorno y secretos locales
+.env
+.env.*
+!.env.example
+
+# Credenciales de Firebase Admin SDK (claves privadas)
+mi-ecommerce-reactjsx-firebase-adminsdk-fbsvc-e6eebdd367.json
+*firebase-adminsdk*.json
+service-account.json
+serviceAccountKey.json
+
+# Logs y archivos temporales del sistema
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
